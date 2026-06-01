@@ -27,7 +27,7 @@
     "rollup": "^3.17.3",
     "rollup-plugin-auto-external": "^2.0.0",
     "rollup-plugin-sourcemaps": "^0.6.3",
-    "vitest": "^2.1.5"
+    "vitest": "^4.1.8"
   },
   "peerDependencies": {
     "@tiptap/core": "^2.0.0-beta.220",
